@@ -3,8 +3,8 @@
 1. Register an OAuth application on GitHub:
 https://github.com/settings/applications/new
 Note the new application's client ID and secret.
-2. Go to admin/config/services/openid-connect and enable the GitHub client. Add the client ID and secret obtained from GitHub.
-3. Enable the OpenID Connect login block at admin/structure/block. This will provide a block containing a "Log in with GitHub" button. **Set the Region to "Secondary" to make it appear with the normal login.**
+2. Go to _admin/config/services/openid-connect_ and enable the GitHub client. Add the client ID and secret obtained from GitHub.
+3. Enable the OpenID Connect login block at _admin/structure/block_. This will provide a block containing a "Log in with GitHub" button. **Set the Region to "Secondary" to make it appear with the normal login.**
 
 
 ##### NOTES:
