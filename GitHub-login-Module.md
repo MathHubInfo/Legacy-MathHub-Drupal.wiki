@@ -8,4 +8,4 @@ Note the new application's client ID and secret.
 
 
 ##### NOTES:
-Make sure the **"Authorization callback URL"**  when registering a new application on github is set correctly. That means: if you test local on docker set it to "http://localhost[:port]/" and for implementing it in the web, set it to the respective website e.g. "https://mathhub.info/"
+Make sure the **"Authorization callback URL"**  when registering a new application on github is set correctly. That means: if you test locally on e.g. docker set it to "http://localhost[:port]/" and for implementing it in the web, set it to the respective website e.g. "https://mathhub.info/"
