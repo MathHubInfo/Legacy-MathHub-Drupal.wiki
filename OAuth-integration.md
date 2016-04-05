@@ -3,10 +3,14 @@ github   -->   gl.mathhub   -->   mathub
 
 
 [github oauth provider](http://doc.gitlab.com/ce/integration/github.html)
+
 [gitlab as oauth-client](http://doc.gitlab.com/ce/integration/omniauth.html)
+
 [gitlab as oauth-provider](http://doc.gitlab.com/ce/integration/oauth_provider.html)
 
+
 [gitlab oauth-client config template](https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/files/gitlab-config-template/gitlab.rb.template) (line 156)
+
 [gitlab oauth-client config explanation](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example) (line 281)
 
 
