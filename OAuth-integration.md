@@ -14,6 +14,10 @@ github   -->   gl.mathhub   -->   mathub
 [gitlab oauth-client config explanation](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example) (line 281)
 
 
+run the following comands after configuration:
+`sudo gitlab-ctl reconfigure`
+`sudo gitlab-ctl restart`
+
 config:
 ```
 gitlab_rails['omniauth_enabled'] = true
