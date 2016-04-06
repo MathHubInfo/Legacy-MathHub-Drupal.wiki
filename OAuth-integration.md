@@ -44,3 +44,4 @@ https://gl.mathhub.info/oauth/oauth/token
 _userinfo endpoint_  
 https://gl.mathhub.info/api/v3/
 
+_see <https://kanboard.net/plugin/gitlab-auth> under "Custom endpoints for self-hosted Gitlab"_
