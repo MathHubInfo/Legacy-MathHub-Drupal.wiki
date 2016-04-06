@@ -1,4 +1,4 @@
-provider   -->   prov.&client   -->   client(scope from gl.mathhub)
+provider   -->   prov.&client   -->   client(scope from gl.mathhub)  
 github   -->   gl.mathhub   -->   mathub
 
 
@@ -34,3 +34,13 @@ gitlab_rails['omniauth_providers'] = [
   }
 ]
 ```
+
+
+### Gitlab ==> mathhub connection
+_auth endpoint_  
+https://gl.mathhub.info/oauth/authorize  
+_token endpoint_  
+https://gl.mathhub.info/oauth/oauth/token  
+_userinfo endpoint_  
+https://gl.mathhub.info/api/v3/
+
