@@ -40,7 +40,7 @@ gitlab_rails['omniauth_providers'] = [
 _auth endpoint_  
 https://gl.mathhub.info/oauth/authorize  
 _token endpoint_  
-https://gl.mathhub.info/oauth/oauth/token  
+https://gl.mathhub.info/oauth/token  
 _userinfo endpoint_  
 https://gl.mathhub.info/api/v3/
 
