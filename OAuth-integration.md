@@ -46,5 +46,3 @@ _userinfo endpoint_
 https://gl.mathhub.info/api/v3/%scope%
 
 for %scope% documentation check [here](http://doc.gitlab.com/ce/api/)
-
-_see <https://kanboard.net/plugin/gitlab-auth> under "Custom endpoints for self-hosted Gitlab"_
