@@ -1,5 +1,14 @@
 This page contains a list of currently relevant Drupal Modules used in MathHub. 
 
+**Legend:**
+
+* `Name` Name of the module
+* `Version` Version of the module
+* `State` Is the module currently enabled on production?
+* `Direct?` Is the module activated directly or as a dependency of another module?
+* `Rethink?` Should we rethink to include this module?
+* `Notes` Comments on the module
+
 ## Drupal Core (Version 7.56)
 | Name              | Direct? | Rethink? |
 |-------------------|---------|----------|
